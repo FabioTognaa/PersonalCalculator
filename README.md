@@ -2,11 +2,17 @@
 
 <img src="public/icon-192.png" width="96" alt="Icona: calcolatrice 3D in pixel art">
 
-Calcolatrice personale per iPhone e Android: leggerissima, veloce e utilizzabile offline. Oltre alla calcolatrice scientifica con formule visuali offre equazioni, basi numeriche, combinatoria, angoli, numeri romani, taglie di scarpe, temperature, interessi, inflazione storica, percentuali, unità di misura, date e dati. I calcoli restano sul telefono.
+This project is basically a personal calculator for both Iphone and Android devices.
+I was tired of calculator mobile apps full of useless features and random stuff, so I decided to write my own.  
+It aimes to be very small, fast and usable offline. 
+Besides the classic scientific calculator, I added a few other essential modes like equations, numeric bases, angles, temperatures, inflation history...
 
-## Installazione
+I chose - after a brainstorming session with Claude - to design a PWA app with Vite, in order to not overkill the tech stack.
+The GUI is very minimal with neutral colors.
 
-Apri **https://fabiotognaa.github.io/PersonalCalculator/** dal telefono, poi:
+## Installation
 
-- **iPhone (Safari)**: Condividi → Aggiungi alla schermata Home
-- **Android (Chrome)**: menu ⋮ → Aggiungi a schermata Home → Installa
+Open **https://fabiotognaa.github.io/PersonalCalculator/** from your device, then:
+
+- **iPhone (Safari)**: Share → Add to Home Screen
+- **Android (Chrome)**: menu ⋮ → Add to Home Screen → Install
